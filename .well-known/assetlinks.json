@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.caviles92.twa",
+    "sha256_cert_fingerprints": ["89:0A:93:B0:7F:A6:43:51:1C:8F:49:88:74:4B:A1:7E:30:77:16:3E:6A:47:35:05:13:5D:AD:F8:2F:B5:9E:1E"]
+  }
+}]
